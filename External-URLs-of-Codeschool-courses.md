@@ -1,2 +1,2 @@
-# Welcome to the codeschool wiki!
+# Welcome !
 [try.jquery.com](http://try.jquery.com/)
